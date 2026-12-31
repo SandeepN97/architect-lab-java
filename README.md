@@ -10,7 +10,7 @@
 
 | Area | What the lab demonstrates |
 | --- | --- |
-| **Rate limiting** | Fixed-window, sliding-window, and token-bucket algorithms |
+| **[Rate limiting](labs/rate-limiter.md)** | Fixed-window, sliding-window, and token-bucket algorithms |
 | **Traffic simulation** | Start/stop controlled request load and change RPS |
 | **Failure injection** | Add latency and observe system behavior |
 | **Security** | JWT authentication with `STUDENT`, `ADMIN`, and `OBSERVER` RBAC |
